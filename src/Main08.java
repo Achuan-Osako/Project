@@ -15,6 +15,6 @@ public class Main08 {
                 sum += in.nextInt();//注意二维数组里面in.nextInt()的使用
             }
         }
-        System.out.println(sum);//赋值后就变了
+        System.out.println(sum);//赋值后就变
     }
 }
